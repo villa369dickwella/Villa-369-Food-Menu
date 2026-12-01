@@ -18,3 +18,10 @@
 button.add-to-cart{appearance:none;-webkit-appearance:none;border:1px solid #c6a45d;border-radius:0;background:#fff;color:#315c43;padding:8px 11px;font:700 10px "DM Sans",sans-serif;letter-spacing:1px;text-transform:uppercase;cursor:pointer}
 button.add-to-cart:hover{background:#173b2c;color:#fff}
 button.add-to-cart:focus-visible{outline:2px solid #b18d4c;outline-offset:3px}
+
+/* Per-dish quantity selector */
+.order-controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:14px}
+.quantity-label{display:inline-flex;align-items:center;gap:7px;color:#68756c;font:700 10px "DM Sans",sans-serif;letter-spacing:.8px;text-transform:uppercase}
+.item-quantity{width:58px;height:34px;border:1px solid #d8d8ce;border-radius:3px;background:#fbfaf6;color:#20352a;text-align:center;font:600 13px "DM Sans",sans-serif}
+.item-quantity:focus{outline:2px solid #c6a45d;outline-offset:1px}
+button.add-to-cart{margin-top:0}
