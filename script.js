@@ -10,13 +10,10 @@ document.getElementById('cartFab').addEventListener('click',openCart);document.g
 function renderCart(){const entries=Object.entries(cart).filter(([,v])=>v.qty>0),count=entries.reduce((s,[,v])=>s+v.qty,0),sum=entries.reduce((s,[,v])=>s+v.price*v.qty,0);cartCount.textContent=count;cartSubtotal.textContent=money(sum);cartItems.innerHTML=entries.length?entries.map(([key,v])=>`<div class="cart-row"><div><h3>${v.name}</h3><div class="line-price">${money(v.price)} each · ${money(v.price*v.qty)}</div></div><div class="qty-controls"><button type="button" data-action="minus" data-key="${key}">−</button><span>${v.qty}</span><button type="button" data-action="plus" data-key="${key}">+</button></div></div>`).join(''):'<div class="cart-empty">Your cart is empty.<br><span>Add your favourite dishes to get started.</span></div>'}
 document.querySelectorAll('.add-to-cart').forEach(btn=>btn.addEventListener('click',()=>{
  const name=btn.dataset.name,price=Number(btn.dataset.price);
- const selector=btn.parentElement.querySelector('.item-quantity');
- const selectedQty=Math.max(1,Math.min(8,parseInt(selector.value,10)||1));
- selector.value=selectedQty;
  if(!cart[name])cart[name]={name,price,qty:0};
- cart[name].qty+=selectedQty;
+ cart[name].qty+=1;
  renderCart();
- const oldText=btn.textContent;btn.textContent=`Added ${selectedQty} ✓`;
+ const oldText=btn.textContent;btn.textContent='Added 1 ✓';
  setTimeout(()=>btn.textContent=oldText,1100);
 }));
 cartItems.addEventListener('click',e=>{const b=e.target.closest('button[data-action]');if(!b)return;const v=cart[b.dataset.key];if(!v)return;v.qty+=b.dataset.action==='plus'?1:-1;if(v.qty<=0)delete cart[b.dataset.key];renderCart()});

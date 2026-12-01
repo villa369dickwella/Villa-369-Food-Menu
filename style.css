@@ -25,3 +25,34 @@ button.add-to-cart:focus-visible{outline:2px solid #b18d4c;outline-offset:3px}
 .item-quantity{width:58px;height:34px;border:1px solid #d8d8ce;border-radius:3px;background:#fbfaf6;color:#20352a;text-align:center;font:600 13px "DM Sans",sans-serif}
 .item-quantity:focus{outline:2px solid #c6a45d;outline-offset:1px}
 button.add-to-cart{margin-top:0}
+
+/* Larger, clearer My Order panel */
+.cart-drawer{width:min(540px,100%)}
+.cart-head{padding:30px 32px}
+.cart-head h2{font-size:36px}
+.cart-items{padding:20px 30px}
+.cart-empty{padding:70px 18px;font-size:16px}
+.cart-row{padding:19px 0;gap:14px}
+.cart-row h3{font-size:20px}
+.line-price{font-size:13px;line-height:1.6}
+.qty-controls{gap:13px}
+.qty-controls button{width:34px;height:34px;font-size:20px}
+.qty-controls span{font-size:15px;min-width:18px}
+.cart-summary{padding:22px 30px 28px;max-height:60%}
+.cart-total{font-size:16px}
+.cart-total strong{font-size:23px}
+.cart-hint{font-size:12px;line-height:1.6;margin:10px 0 17px}
+#checkoutForm{gap:9px}
+#checkoutForm label{font-size:12px;margin-top:7px}
+#checkoutForm input,#checkoutForm textarea{padding:13px 14px;font-size:14px}
+.checkout-button{padding:16px;font-size:12px}
+.cart-fab{padding:15px 21px;font-size:13px}
+.cart-fab b{min-width:25px;height:25px;font-size:12px}
+@media(max-width:700px){
+ .cart-head{padding:24px 22px}
+ .cart-head h2{font-size:32px}
+ .cart-items{padding:15px 22px}
+ .cart-summary{max-height:64%;padding:18px 22px 22px}
+ .cart-row h3{font-size:18px}
+ .cart-fab{padding:13px 17px;font-size:12px}
+}
